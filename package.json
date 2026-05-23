@@ -1,0 +1,17 @@
+{
+  "name": "fitflex-ugo",
+  "version": "1.0.0",
+  "description": "IRONCLAD — Premium Gym Fitness Wear E-commerce Site",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "dev": "python3 -m http.server 8000 --directory qwerty",
+    "lint": "echo 'No linter configured yet'"
+  },
+  "keywords": ["fitness", "ecommerce", "gym-wear"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@vercel/speed-insights": "^1.0.12"
+  }
+}
